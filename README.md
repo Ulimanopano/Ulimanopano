@@ -1,6 +1,6 @@
 # Nantai Nava Nolazco
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&vCenter=true&width=435&lines=Curioso+por+naturaleza%2C+ingeniero+por+vocaci%C3%B3n)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&vCenter=true&width=620&lines=Curioso+por+naturaleza%2C+ingeniero+por+vocaci%C3%B3n)](https://git.io/typing-svg)
 
 ## Tecnologías
 
